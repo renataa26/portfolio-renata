@@ -4,8 +4,6 @@ import {
   Link2,
   Mail,
   Music2,
-  Twitter,
-  Youtube,
   type LucideIcon,
 } from 'lucide-react'
 import { profile } from '../data/content'
@@ -13,9 +11,7 @@ import { profile } from '../data/content'
 const ICONS: Record<string, LucideIcon> = {
   Instagram: Instagram,
   TikTok: Music2,
-  'X / Twitter': Twitter,
   LinkedIn: Linkedin,
-  YouTube: Youtube,
   Email: Mail,
 }
 
@@ -29,7 +25,7 @@ export default function SocialLinks() {
   return (
     <div>
       <p className="text-xs font-extrabold uppercase tracking-[0.2em] text-pink-deep">Media sosial</p>
-      <ul className="mt-3 grid grid-cols-2 gap-2.5 sm:grid-cols-3">
+      <ul className="mt-3 grid grid-cols-2 gap-2.5">
         {profile.socials.map((s, i) => {
           const Icon = ICONS[s.name] ?? Link2
           const filled = Boolean(s.url)

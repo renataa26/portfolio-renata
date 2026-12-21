@@ -33,12 +33,14 @@ export default function Certificates({ certificates, achievements }: Props) {
                   <TiltCard strength={4} className="card flex items-center gap-4 p-4">
                     <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-2xl bg-gradient-to-br from-blue/70 via-lilac/60 to-mint/60">
                       {c.file ? (
-                        <img
-                          src={c.file}
-                          alt={`Sertifikat ${c.title}`}
-                          loading="lazy"
-                          className="h-full w-full object-cover"
-                        />
+                        <a href={c.file} target="_blank" rel="noreferrer" aria-label={`Lihat sertifikat ${c.title}`} className="block h-full w-full bg-white">
+                          <img
+                            src={c.file}
+                            alt={`Sertifikat ${c.title}`}
+                            loading="lazy"
+                            className="h-full w-full object-contain"
+                          />
+                        </a>
                       ) : (
                         <div className="grid h-full place-items-center">
                           <div className="flex flex-col items-center gap-1 rounded-lg border border-dashed border-white/25 bg-white/5 px-2 py-1.5 text-center">
@@ -77,9 +79,15 @@ export default function Certificates({ certificates, achievements }: Props) {
               {achievements.map((a, i) => (
                 <Reveal key={a.title} delay={i * 80}>
                   <div className="card flex items-start gap-4 p-5">
-                    <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-pink/70 text-ink">
-                      <Trophy size={18} />
-                    </span>
+                    {a.file ? (
+                      <a href={a.file} target="_blank" rel="noreferrer" aria-label={`Lihat foto ${a.title}`} className="block h-20 w-20 shrink-0 overflow-hidden rounded-2xl bg-white">
+                        <img src={a.file} alt={`Foto prestasi ${a.title}`} loading="lazy" className="h-full w-full object-contain" />
+                      </a>
+                    ) : (
+                      <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-pink/70 text-ink">
+                        <Trophy size={18} />
+                      </span>
+                    )}
                     <div className="min-w-0 flex-1">
                       <div className="flex items-start justify-between gap-2">
                         <p className="font-display text-base font-bold leading-tight">{a.title}</p>

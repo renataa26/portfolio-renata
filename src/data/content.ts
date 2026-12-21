@@ -1,3 +1,5 @@
+import posterAward from '../../asset/sertifikatprestasi/Road to EECCIS 2026 – 3rd Place Poster Award (Renata Aulia Yusuf).jpg.jpeg'
+
 export interface Skill {
   name: string
   kind: string
@@ -47,6 +49,8 @@ export interface Certificate {
 export interface Achievement {
   title: string
   year: string
+  /** Foto bukti prestasi. */
+  file?: string
   /** Kosongkan untuk slot yang belum diisi. */
   detail?: string
 }
@@ -80,22 +84,21 @@ export interface Profile {
 export const profile: Profile = {
   name: 'Renata Aulia Yusuf',
   nick: 'Renata',
+  heroPhoto: `${import.meta.env.BASE_URL}foto/renata.jpeg`,
   school: 'SMKN 2 Surabaya',
   status: 'Masih bersekolah',
   tagline: 'Suka belajar hal baru, satu eksperimen setiap hari.',
   about:
     'Halo! Aku Renata Aulia Yusuf, pelajar SMKN 2 Surabaya. Aku punya banyak hobi yang berganti-ganti sesuai suasana hati, dan aku paling senang ketika bisa belajar sesuatu yang benar-benar baru. Dari situlah aku mulai menulis kode: penasaran bagaimana sebuah halaman web bisa bergerak, lalu mencoba membuatnya sendiri.',
   github: 'https://github.com/renataa26',
-  email: '',
-  whatsapp: '',
+  email: 'renataauliaysf01@gmail.com',
+  whatsapp: '6285755207358',
   discord: '',
   socials: [
-    { name: 'Instagram', url: '' },
-    { name: 'TikTok', url: '' },
-    { name: 'X / Twitter', url: '' },
+    { name: 'Instagram', url: 'https://www.instagram.com/lllrenaataa?evlk=a2J3NDhwMXpkcHlu' },
+    { name: 'TikTok', url: 'https://www.tiktok.com/@udoncarbonaraakk' },
     { name: 'LinkedIn', url: '' },
-    { name: 'YouTube', url: '' },
-    { name: 'Email', url: '' },
+    { name: 'Email', url: 'mailto:renataauliaysf01@gmail.com' },
   ],
   hobbies: [
     { name: 'Drawing' },
@@ -165,7 +168,7 @@ export const profile: Profile = {
     { title: 'Slot sertifikat 2', issuer: 'Nama penerbit / lembaga', year: '20__' },
   ],
   achievements: [
-    { title: 'Slot prestasi 1', year: '20__' },
+    { title: '3rd Place Poster Award', year: '2026', detail: 'Road to EECCIS 2026', file: posterAward },
     {
       title: 'Ekskul Robotik ELITE',
       year: '2026',
