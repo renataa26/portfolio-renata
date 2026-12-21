@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { ChevronLeft, ChevronRight, Pause, Play } from 'lucide-react'
 
-const drawingPhotos = Array.from({ length: 6 }, (_, i) => `/hobi/drawing/drawing-${i + 1}.jpg`)
+const drawingPhotos = Array.from({ length: 6 }, (_, i) => `${import.meta.env.BASE_URL}hobi/drawing/drawing-${i + 1}.jpg`)
 
 interface Props {
   name?: string

@@ -6,8 +6,8 @@ import { profile } from '../data/content'
 
 const tints = ['from-pink/80 to-pink/20', 'from-blue/80 to-blue/20', 'from-mint/80 to-mint/20', 'from-lilac/80 to-lilac/20']
 const chips = ['bg-pink/70', 'bg-blue/70', 'bg-mint/70', 'bg-lilac/70']
-const editingPhotos = Array.from({ length: 4 }, (_, i) => `/hobi/editing/editing-${i + 1}.jpeg`)
-const bakingPhotos = Array.from({ length: 3 }, (_, i) => `/hobi/baking/baking-${i + 1}.jpeg`)
+const editingPhotos = Array.from({ length: 4 }, (_, i) => `${import.meta.env.BASE_URL}hobi/editing/editing-${i + 1}.jpeg`)
+const bakingPhotos = Array.from({ length: 3 }, (_, i) => `${import.meta.env.BASE_URL}hobi/baking/baking-${i + 1}.jpeg`)
 const galleries: Record<string, string[]> = { Editing: editingPhotos, Baking: bakingPhotos }
 
 /**
