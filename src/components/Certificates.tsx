@@ -33,7 +33,7 @@ export default function Certificates({ certificates, achievements }: Props) {
                   <TiltCard strength={4} className="card flex items-center gap-4 p-4">
                     <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-2xl bg-gradient-to-br from-blue/70 via-lilac/60 to-mint/60">
                       {c.file ? (
-                        <a href={c.file} target="_blank" rel="noreferrer" aria-label={`Lihat sertifikat ${c.title}`} className="block h-full w-full bg-white">
+                        <a href={c.pdf ?? c.file} target="_blank" rel="noreferrer" aria-label={`Lihat sertifikat ${c.title}`} className="block h-full w-full bg-white">
                           <img
                             src={c.file}
                             alt={`Sertifikat ${c.title}`}

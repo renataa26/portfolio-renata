@@ -44,6 +44,8 @@ export interface Certificate {
   year: string
   /** Path gambar sertifikat, mis. '/sertifikat/web-dasar.jpg'. Kosong = slot kosong. */
   file?: string
+  /** Dokumen lengkap sertifikat yang bisa dibuka dari pratinjau. */
+  pdf?: string
 }
 
 export interface Achievement {
@@ -109,10 +111,10 @@ export const profile: Profile = {
   experiences: [
     {
       year: 'ELITE',
-      title: 'ELITE',
-      place: 'Organisasi',
+      title: 'Sekretaris',
+      place: 'ELITE',
       status: 'aktif',
-      detail: 'ELITE',
+      detail: 'Sekretaris ELITE.',
     },
     {
       year: 'ELITE',
@@ -210,18 +212,15 @@ export const profile: Profile = {
       url: 'https://github.com/renataa26/Lettersgo',
       tint: 'mint',
     },
-    {
-      name: 'renataa26',
-      description:
-        'Repo profil GitHub: kartu perkenalan yang tampil di halaman utama profilku.',
-      language: 'Markdown',
-      url: 'https://github.com/renataa26/renataa26',
-      tint: 'lilac',
-    },
   ],
   certificates: [
-    { title: 'Slot sertifikat 1', issuer: 'Nama penerbit / lembaga', year: '20__' },
-    { title: 'Slot sertifikat 2', issuer: 'Nama penerbit / lembaga', year: '20__' },
+    {
+      title: 'Kunjungan Industri SMKN 2 Surabaya',
+      issuer: 'Gamelab Indonesia · PT Educa Sisfomedia Indonesia',
+      year: '2026',
+      file: '/sertifikat/kunjungan-industri-smkn2-surabaya-1.jpg',
+      pdf: '/sertifikat/kunjungan-industri-smkn2-surabaya.pdf',
+    },
   ],
   achievements: [
     { title: '3rd Place Poster Award', year: '2026', detail: 'Road to EECCIS 2026', file: posterAward },

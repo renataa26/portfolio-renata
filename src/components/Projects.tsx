@@ -22,7 +22,7 @@ export default function Projects() {
               <p className="text-xs font-extrabold uppercase tracking-[0.2em] text-mint-deep">Proyek</p>
               <h2 className="mt-2 text-3xl font-extrabold sm:text-4xl">Yang sudah kubuat</h2>
               <p className="mt-3 max-w-xl text-ink-soft">
-                Diambil langsung dari repo publik GitHub-ku, <span className="font-bold text-[#f4eef7]">@renataa26</span>.
+                Beberapa proyek yang pernah kubuat.
               </p>
             </div>
             <a
