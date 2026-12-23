@@ -3,6 +3,21 @@ import TiltCard from './TiltCard'
 import { profile } from '../data/content'
 import { tintClass } from '../lib/tints'
 
+const skillLogos: Record<string, { slug: string; color: string }[]> = {
+  JavaScript: [{ slug: 'javascript', color: 'F7DF1E' }],
+  TypeScript: [{ slug: 'typescript', color: '3178C6' }],
+  'PHP & Laravel': [
+    { slug: 'php', color: '777BB4' },
+    { slug: 'laravel', color: 'FF2D20' },
+  ],
+  'HTML & CSS': [
+    { slug: 'html5', color: 'E34F26' },
+    { slug: 'css', color: '1572B6' },
+  ],
+  SQL: [{ slug: 'mysql', color: '4479A1' }],
+  Python: [{ slug: 'python', color: '3776AB' }],
+}
+
 export default function Skills() {
   return (
     <section id="keahlian" className="scroll-mt-24 py-16 sm:py-20">
@@ -26,9 +41,17 @@ export default function Skills() {
                     <p className="font-display text-xl font-bold">{s.name}</p>
                     <p className="text-xs font-bold uppercase tracking-wider text-ink-soft">{s.kind}</p>
                   </div>
-                  <span className={`grid h-9 w-9 shrink-0 place-items-center rounded-2xl font-display text-sm font-extrabold ${tintClass[s.tint]}`}>
-                    {s.name.slice(0, 2)}
-                  </span>
+                  <div className="flex h-10 shrink-0 items-center gap-1" aria-label={`Logo ${s.name}`}>
+                    {(skillLogos[s.name] ?? []).map((logo) => (
+                      <img
+                        key={logo.slug}
+                        src={`https://cdn.simpleicons.org/${logo.slug}/${logo.color}`}
+                        alt=""
+                        aria-hidden="true"
+                        className="h-7 w-7 object-contain"
+                      />
+                    ))}
+                  </div>
                 </div>
                 <p className="mt-4 text-sm text-ink-soft">{s.note}</p>
                 <div className="mt-4 h-1.5 overflow-hidden rounded-full bg-white/10">
