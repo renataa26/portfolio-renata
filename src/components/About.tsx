@@ -24,7 +24,11 @@ export default function About() {
         <div className="mt-8 grid gap-6 lg:grid-cols-[1.2fr_1fr]">
           <Reveal delay={80}>
             <TiltCard strength={3} className="card h-full">
-              <p className="text-base leading-relaxed text-ink-soft sm:text-lg">{profile.about}</p>
+              <div className="max-h-64 space-y-4 overflow-y-auto pr-3 text-base leading-relaxed text-ink-soft sm:text-lg [scrollbar-width:thin] [scrollbar-color:#ffffff40_transparent] [&::-webkit-scrollbar]:w-1.5 [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb]:bg-white/25 [&::-webkit-scrollbar-track]:bg-transparent">
+                {profile.about.split('\n\n').map((para, i) => (
+                  <p key={i}>{para}</p>
+                ))}
+              </div>
               <p className="mt-4 rounded-2xl border border-white/10 bg-white/5 p-4 text-sm font-semibold text-[#f4eef7]">
                 Hobiku sering berubah, dan itu bukan masalah: setiap hobi baru jadi cara lain untuk belajar.
                 Kalau ada sesuatu yang belum pernah aku coba, biasanya aku langsung penasaran.

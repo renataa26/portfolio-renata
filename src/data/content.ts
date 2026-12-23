@@ -89,11 +89,11 @@ export const profile: Profile = {
   status: 'Masih bersekolah',
   tagline: 'Suka belajar hal baru, satu eksperimen setiap hari.',
   about:
-    'Halo! Aku Renata Aulia Yusuf, pelajar SMKN 2 Surabaya. Aku punya banyak hobi yang berganti-ganti sesuai suasana hati, dan aku paling senang ketika bisa belajar sesuatu yang benar-benar baru. Dari situlah aku mulai menulis kode: penasaran bagaimana sebuah halaman web bisa bergerak, lalu mencoba membuatnya sendiri.',
+    'Halo! Aku Renata Aulia Yusuf, siswi SMK Negeri 2 Surabaya jurusan Rekayasa Perangkat Lunak (RPL).\n\nAku adalah orang yang punya banyak minat dan senang mempelajari hal-hal baru. Dua hal yang paling aku sukai adalah bisnis dan coding. Bagiku, keduanya punya keseruan tersendiri.\n\nDi bidang bisnis, aku pernah berjualan siomay dan dimsum saat bazar sekolah. Waktu SMP, aku juga pernah dipercaya menjadi perwakilan penjualan kelas untuk bazar. Aku pernah berjualan es cemil, dan sekarang aku sedang menjalankan usaha kecil-kecilan dengan berjualan stiker.\n\nSelain bisnis, aku suka bereksperimen dengan coding dan membuat project sendiri. Beberapa hasil project-ku bisa kamu lihat di repository GitHub-ku!\n\nAku mungkin butuh sedikit waktu untuk memahami sesuatu yang baru, tetapi kalau sudah paham, aku bisa terus mengembangkannya. Aku percaya bahwa setiap pengalaman adalah kesempatan untuk belajar dan bertumbuh.',
   github: 'https://github.com/renataa26',
   email: 'renataauliaysf01@gmail.com',
   whatsapp: '6285755207358',
-  discord: '',
+  discord: 'https://discord.com/users/1297954223249555469',
   socials: [
     { name: 'Instagram', url: 'https://www.instagram.com/lllrenaataa?evlk=a2J3NDhwMXpkcHlu' },
     { name: 'TikTok', url: 'https://www.tiktok.com/@udoncarbonaraakk' },
@@ -108,28 +108,84 @@ export const profile: Profile = {
   ],
   experiences: [
     {
-      year: '2026',
-      title: 'Ekskul Robotik',
-      place: 'ELITE',
+      year: 'ELITE',
+      title: 'ELITE',
+      place: 'Organisasi',
       status: 'aktif',
-      detail: 'Merancang dan merakit robot bersama tim, ikut sesi latihan rutin.',
+      detail: 'ELITE',
+    },
+    {
+      year: 'ELITE',
+      title: 'Bendahara Organisasi',
+      place: 'Organisasi',
+      status: 'tidak aktif',
+      detail: 'Pernah menjadi bendahara organisasi.',
+    },
+    {
+      year: 'Kelas XI',
+      title: 'Bendahara Kelas',
+      place: 'Kelas',
+      status: 'aktif',
+      detail: 'Bendahara kelas XI.',
     },
     {
       year: '20__',
-      title: 'Slot pengalaman 2',
+      title: 'Slot pengalaman 3',
+      place: 'Nama acara / organisasi',
+      status: 'tidak aktif',
+    },
+    {
+      year: '20__',
+      title: 'Slot pengalaman 4',
+      place: 'Nama acara / organisasi',
+      status: 'tidak aktif',
+    },
+    {
+      year: '20__',
+      title: 'Slot pengalaman 5',
+      place: 'Nama acara / organisasi',
+      status: 'tidak aktif',
+    },
+    {
+      year: '20__',
+      title: 'Slot pengalaman 6',
       place: 'Nama acara / organisasi',
       status: 'tidak aktif',
     },
   ],
   skills: [
-    { name: 'PHP', kind: 'Bahasa', note: 'Backend & halaman dinamis', tint: 'lilac' },
-    { name: 'JavaScript', kind: 'Bahasa', note: 'Interaksi di browser', tint: 'blue' },
-    { name: 'Node.js', kind: 'Runtime', note: 'Server & tools berbasis JS', tint: 'mint' },
+    { name: 'JavaScript', kind: 'Bahasa', note: 'Logika dan interaksi website', tint: 'blue' },
+    { name: 'TypeScript', kind: 'Bahasa', note: 'Mengembangkan proyek React dengan tipe data yang jelas', tint: 'blue' },
+    { name: 'PHP & Laravel', kind: 'Backend', note: 'Pengembangan backend', tint: 'lilac' },
+    { name: 'HTML & CSS', kind: 'Styling', note: 'Memperkuat tampilan website responsif', tint: 'pink' },
+    { name: 'SQL', kind: 'Database', note: 'Rekomendasi berikutnya untuk belajar pengelolaan database', tint: 'mint' },
     { name: 'Python', kind: 'Bahasa', note: 'Skrip & eksperimen kecil', tint: 'pink' },
-    { name: 'CSS', kind: 'Styling', note: 'Tata letak dan warna', tint: 'blue' },
-    { name: 'MySQL', kind: 'Database', note: 'Menyimpan dan mengolah data', tint: 'mint' },
   ],
   projects: [
+    {
+      name: 'AU Studio',
+      description:
+        'Generator post TikTok untuk membuat konten visual dengan cepat.',
+      language: 'TypeScript',
+      url: 'https://github.com/renataa26/austudio',
+      tint: 'lilac',
+    },
+    {
+      name: 'EduKids Play',
+      description:
+        'Aplikasi web edukasi anak dengan antarmuka interaktif.',
+      language: 'TypeScript',
+      url: 'https://github.com/renataa26/edukidsplay',
+      tint: 'mint',
+    },
+    {
+      name: 'Restrip',
+      description:
+        'Photobooth digital: gunakan kamera, susun photostrip, dan unduh hasilnya.',
+      language: 'PHP',
+      url: 'https://github.com/renataa26/restrip',
+      tint: 'pink',
+    },
     {
       name: 'restrip-photobooth',
       description:

@@ -24,12 +24,10 @@ export default function Footer() {
             <Github size={15} /> @renataa26
           </a>
           <a
-            href={`${profile.github}`}
-            target="_blank"
-            rel="noreferrer"
+            href={`mailto:${profile.email}`}
             className="inline-flex items-center gap-2 rounded-full bg-pink/70 px-4 py-2 text-sm font-bold hover:bg-pink"
           >
-            <Mail size={15} /> Sapa lewat GitHub
+            <Mail size={15} /> Sapa lewat Email
           </a>
         </div>
       </div>
